@@ -1,0 +1,22 @@
+apiVersion: v2
+name: cloudflare-exporter
+version: 0.2.2
+appVersion: 0.0.16
+home: https://github.com/phamlengocson/cloudflare-exporter
+description: A Helm chart for Cloudflare Prometheus Exporter by Pham Le Ngoc Son
+icon: https://www.cloudflare.com/img/logo-web-badges/cf-logo-on-white-bg.svg
+keywords:
+  - prometheus
+  - cloudflare
+  - monitoring
+  - exporter
+  - metrics
+sources:
+  - https://github.com/phamlengocson/cloudflare-exporter
+maintainers:
+  - name: Pham Le Ngoc Son
+engine: gotpl
+type: application
+annotations:
+  artifacthub.io/changes: |
+    - Initial helm chart changelog
